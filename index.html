@@ -4,19 +4,19 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>SAUNISH | Handmade Luxury</title>
-<meta name="description" content="Discover handmade beauty, accessories and lifestyle products at SAUNISH.">
+<title>SAUNISH | Handmade Luxury Boutique</title>
+<meta name="description" content="Discover thoughtfully handmade creations at SAUNISH.">
 
 <style>
 :root {
-  --cream: #FAF7F1;
+  --cream: #F6F1E8;
   --white: #FFFEFC;
   --burgundy: #702D3B;
   --wine: #4A202B;
-  --text: #382B2A;
-  --muted: #857773;
-  --border: #E9DED5;
-  --gold: #B49A79;
+  --text: #403532;
+  --muted: #877B73;
+  --border: #E7DCD1;
+  --soft: #F0E7DE;
 }
 
 * {
@@ -25,7 +25,9 @@
   box-sizing: border-box;
 }
 
-html { scroll-behavior: smooth; }
+html {
+  scroll-behavior: smooth;
+}
 
 body {
   background: var(--cream);
@@ -33,24 +35,836 @@ body {
   font-family: Georgia, serif;
 }
 
-a { color: inherit; text-decoration: none; }
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button, input, textarea, select {
+  font: inherit;
+}
+
+/* ANNOUNCEMENT */
 
 .announcement {
   background: var(--wine);
   color: white;
   text-align: center;
-  padding: 11px;
-  font-size: 12px;
-  letter-spacing: 1px;
+  padding: 11px 8px;
+  font-size: 11px;
+  letter-spacing: 1.5px;
 }
+
+/* HEADER */
 
 header {
   background: var(--white);
-  border-bottom: 1px solid var(--border);
-  padding: 22px 6%;
+  padding: 20px 6%;
   text-align: center;
+  border-bottom: 1px solid var(--border);
 }
 
 .logo {
   color: var(--wine);
-  fo
+  font-size: 42px;
+  letter-spacing: 10px;
+}
+
+.domain {
+  color: var(--burgundy);
+  font-size: 14px;
+  margin-top: 3px;
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px;
+  margin-top: 20px;
+}
+
+nav a {
+  font-size: 13px;
+  transition: .2s;
+}
+
+nav a:hover {
+  color: var(--burgundy);
+}
+
+/* HERO */
+
+.hero {
+  background: var(--soft);
+  min-height: 390px;
+  padding: 85px 9%;
+  display: flex;
+  align-items: center;
+}
+
+.hero-content {
+  max-width: 650px;
+}
+
+.eyebrow {
+  color: var(--burgundy);
+  font-size: 12px;
+  letter-spacing: 4px;
+}
+
+.hero h1 {
+  color: var(--wine);
+  font-size: clamp(55px, 9vw, 85px);
+  letter-spacing: 9px;
+  margin: 20px 0;
+}
+
+.hero h2 {
+  color: var(--burgundy);
+  font-size: clamp(23px, 4vw, 35px);
+  font-style: italic;
+  font-weight: normal;
+  margin-bottom: 18px;
+}
+
+.hero p {
+  color: var(--text);
+  line-height: 1.9;
+  max-width: 440px;
+}
+
+.button {
+  display: inline-block;
+  background: var(--burgundy);
+  color: white;
+  border: 1px solid var(--burgundy);
+  padding: 14px 25px;
+  margin-top: 24px;
+  font-size: 13px;
+  cursor: pointer;
+  transition: .2s;
+}
+
+.button:hover {
+  background: var(--wine);
+}
+
+/* COLLECTIONS */
+
+.section {
+  padding: 70px 7%;
+  text-align: center;
+}
+
+.section-title {
+  color: var(--wine);
+  font-size: 29px;
+  letter-spacing: 4px;
+  font-weight: normal;
+}
+
+.subtitle {
+  color: var(--muted);
+  margin: 13px 0 35px;
+  font-size: 14px;
+}
+
+.categories {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 18px;
+}
+
+.category {
+  background: var(--white);
+  border: 1px solid var(--border);
+  padding: 12px 12px 23px;
+  transition: .2s;
+}
+
+.category:hover {
+  transform: translateY(-4px);
+}
+
+.photo-space {
+  height: 200px;
+  background: var(--soft);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: var(--muted);
+  font-size: 11px;
+  letter-spacing: 2px;
+  text-align: center;
+  padding: 12px;
+}
+
+.category h3 {
+  color: var(--wine);
+  font-size: 19px;
+  font-weight: normal;
+  margin: 18px 0 8px;
+}
+
+.category p {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.small-button {
+  display: inline-block;
+  background: var(--burgundy);
+  color: white;
+  padding: 10px 20px;
+  margin-top: 15px;
+  font-size: 12px;
+}
+
+/* OUR STORY */
+
+.story {
+  background: #EEE5DC;
+  padding: 70px 10%;
+  text-align: center;
+  line-height: 1.9;
+}
+
+.story h2 {
+  color: var(--wine);
+  font-size: 28px;
+  font-weight: normal;
+  letter-spacing: 4px;
+  margin-bottom: 20px;
+}
+
+.story p {
+  max-width: 680px;
+  margin: auto;
+}
+
+/* ORDERING */
+
+.order-section {
+  padding: 65px 7%;
+  text-align: center;
+}
+
+.order-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 18px;
+  margin-top: 32px;
+}
+
+.order-card {
+  background: var(--white);
+  border: 1px solid var(--border);
+  padding: 25px 18px;
+}
+
+.order-card h3 {
+  color: var(--wine);
+  font-size: 19px;
+  font-weight: normal;
+  margin: 12px 0;
+}
+
+.order-card p {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.order-icon {
+  color: var(--burgundy);
+  font-size: 28px;
+}
+
+/* PAYMENT */
+
+.payment {
+  padding: 65px 7%;
+  text-align: center;
+  background: #EEE5DC;
+}
+
+.payment-box {
+  max-width: 650px;
+  margin: 30px auto 0;
+  padding: 28px;
+  background: var(--white);
+  border: 1px solid var(--border);
+  text-align: left;
+}
+
+.payment-choice {
+  display: block;
+  padding: 17px;
+  background: var(--cream);
+  border: 1px solid var(--border);
+  margin: 12px 0;
+  color: var(--wine);
+  cursor: pointer;
+}
+
+.payment-choice input {
+  accent-color: var(--burgundy);
+  margin-right: 9px;
+}
+
+.bank-details {
+  background: var(--soft);
+  padding: 17px;
+  margin-top: 15px;
+  line-height: 1.9;
+  font-size: 13px;
+}
+
+/* ENQUIRY */
+
+.enquiry {
+  padding: 65px 7%;
+  text-align: center;
+}
+
+.form-box {
+  max-width: 650px;
+  margin: 30px auto 0;
+  background: var(--white);
+  border: 1px solid var(--border);
+  padding: 28px;
+  text-align: left;
+}
+
+.form-box h3 {
+  color: var(--wine);
+  font-weight: normal;
+  font-size: 22px;
+  margin-bottom: 20px;
+}
+
+.field {
+  margin-bottom: 17px;
+}
+
+.field label {
+  display: block;
+  color: var(--wine);
+  font-size: 13px;
+  margin-bottom: 8px;
+}
+
+.field input,
+.field textarea {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid var(--border);
+  background: var(--white);
+  color: var(--text);
+}
+
+.field textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+/* CONTACT */
+
+.contact {
+  background: var(--soft);
+  padding: 65px 7%;
+  text-align: center;
+}
+
+.contact h2 {
+  color: var(--wine);
+  font-size: 28px;
+  font-weight: normal;
+  letter-spacing: 3px;
+}
+
+.contact p {
+  color: var(--muted);
+  margin-top: 14px;
+  line-height: 1.8;
+}
+
+.contact-buttons {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+.contact-buttons a {
+  background: var(--burgundy);
+  color: white;
+  padding: 13px 22px;
+  font-size: 13px;
+}
+
+/* FOOTER */
+
+footer {
+  background: var(--wine);
+  color: white;
+  padding: 38px 15px;
+  text-align: center;
+  line-height: 2;
+}
+
+footer .logo {
+  color: var(--cream);
+}
+
+footer p {
+  color: #E8DAD5;
+  font-size: 13px;
+}
+
+/* CART */
+
+.cart-button {
+  position: fixed;
+  bottom: 18px;
+  right: 18px;
+  z-index: 5;
+  border: 0;
+  background: var(--burgundy);
+  color: white;
+  padding: 14px 20px;
+  cursor: pointer;
+}
+
+.cart-panel {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 10;
+  background: #0008;
+  justify-content: flex-end;
+}
+
+.cart-panel.open {
+  display: flex;
+}
+
+.cart-content {
+  background: var(--white);
+  width: min(390px, 90%);
+  height: 100%;
+  padding: 28px;
+  overflow-y: auto;
+}
+
+.close-cart {
+  float: right;
+  background: none;
+  border: 0;
+  font-size: 26px;
+  cursor: pointer;
+}
+
+.cart-content h2 {
+  color: var(--wine);
+  margin: 25px 0;
+}
+
+.cart-content p {
+  color: var(--muted);
+  line-height: 1.8;
+}
+
+/* MOBILE */
+
+@media(max-width:600px) {
+  .logo {
+    font-size: 32px;
+    letter-spacing: 7px;
+  }
+
+  nav {
+    gap: 15px;
+  }
+
+  nav a {
+    font-size: 12px;
+  }
+
+  .hero {
+    padding: 70px 7%;
+  }
+
+  .section {
+    padding: 50px 5%;
+  }
+
+  .photo-space {
+    height: 175px;
+  }
+
+  .form-box,
+  .payment-box {
+    padding: 19px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div class="announcement">
+  HANDMADE WITH LOVE ♡ &nbsp; FREE DELIVERY ON ORDERS ABOVE RS. 2,500
+</div>
+
+<header>
+  <div class="logo">SAUNISH</div>
+  <div class="domain">.com.pk</div>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#collections">Shop All</a>
+    <a href="#story">Our Story</a>
+    <a href="#order">Ordering</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+
+<section class="hero" id="home">
+  <div class="hero-content">
+
+    <div class="eyebrow">THE ART OF HANDMADE LUXURY</div>
+
+    <h1>SAUNISH</h1>
+
+    <h2>Thoughtfully Made. Beautifully Yours.</h2>
+
+    <p>
+      Discover a world of handcrafted details,
+      creative expressions and timeless elegance.
+      Every creation has a story.
+    </p>
+
+    <a href="#collections" class="button">
+      EXPLORE OUR COLLECTIONS →
+    </a>
+
+  </div>
+</section>
+
+<section class="section" id="collections">
+
+  <h2 class="section-title">OUR COLLECTIONS</h2>
+
+  <p class="subtitle">
+    A little something, made with love.
+  </p>
+
+  <div class="categories">
+
+    <article class="category">
+      <div class="photo-space">
+        YOUR REAL NAIL PHOTOS
+      </div>
+      <h3>Handmade Press-on Nails</h3>
+      <p>Handcrafted designs, made for your style.</p>
+      <a href="#contact" class="small-button">Shop Now →</a>
+    </article>
+
+    <article class="category">
+      <div class="photo-space">
+        YOUR REAL CANDLE PHOTOS
+      </div>
+      <h3>Candles</h3>
+      <p>Handmade candles for your special spaces.</p>
+      <a href="#contact" class="small-button">Shop Now →</a>
+    </article>
+
+    <article class="category">
+      <div class="photo-space">
+        YOUR REAL CONCRETE PHOTOS
+      </div>
+      <h3>Concrete Products</h3>
+      <p>Unique creations with a modern touch.</p>
+      <a href="#contact" class="small-button">Shop Now →</a>
+    </article>
+
+    <article class="category">
+      <div class="photo-space">
+        YOUR REAL BRACELET PHOTOS
+      </div>
+      <h3>Bracelets</h3>
+      <p>Beautiful accessories and personalised creations.</p>
+      <a href="#contact" class="small-button">Shop Now →</a>
+    </article>
+
+    <article class="category">
+      <div class="photo-space">
+        YOUR REAL HAIRCARE PHOTOS
+      </div>
+      <h3>Shampoo, Hair Oils & Soaps</h3>
+      <p>Everyday care and handmade essentials.</p>
+      <a href="#contact" class="small-button">Shop Now →</a>
+    </article>
+
+  </div>
+</section>
+
+<section class="story" id="story">
+
+  <h2>THE SAUNISH STORY</h2>
+
+  <p>
+    SAUNISH is a handmade boutique inspired by
+    creativity, individuality and thoughtful craftsmanship.
+    From beauty and accessories to lifestyle creations,
+    every collection celebrates the beauty of handmade.
+  </p>
+
+</section>
+
+<section class="order-section" id="order">
+
+  <h2 class="section-title">HOW TO ORDER</h2>
+
+  <p class="subtitle">
+    Choose the way that works best for you.
+  </p>
+
+  <div class="order-grid">
+
+    <div class="order-card">
+      <div class="order-icon">◉</div>
+      <h3>WhatsApp</h3>
+      <p>
+        Contact us directly to place an order
+        or ask about a product.
+      </p>
+      <a href="#" class="small-button">
+        WhatsApp — Add Number Later
+      </a>
+    </div>
+
+    <div class="order-card">
+      <div class="order-icon">◎</div>
+      <h3>Instagram</h3>
+      <p>
+        Visit our Instagram page for updates
+        and product inspiration.
+      </p>
+      <a href="https://instagram.com/saunish.com.pk"
+         target="_blank" rel="noopener"
+         class="small-button">
+        Visit Instagram
+      </a>
+    </div>
+
+    <div class="order-card">
+      <div class="order-icon">?</div>
+      <h3>Ask a Question</h3>
+      <p>
+        Have a question or a custom idea?
+        Send us an enquiry.
+      </p>
+      <a href="#enquiry" class="small-button">
+        Send an Enquiry
+      </a>
+    </div>
+
+  </div>
+</section>
+
+<section class="payment" id="payment">
+
+  <h2 class="section-title">PAYMENT OPTIONS</h2>
+
+  <p class="subtitle">
+    Choose your preferred payment method.
+  </p>
+
+  <div class="payment-box">
+
+    <label class="payment-choice">
+      <input type="radio" name="payment" value="COD" checked>
+      Cash on Delivery (COD)
+    </label>
+
+    <label class="payment-choice">
+      <input type="radio" name="payment" value="Bank Transfer">
+      Bank Transfer (Online Payment)
+    </label>
+
+    <div class="bank-details">
+      <strong>SAUNISH BANK DETAILS</strong><br>
+      Bank Name: Add later<br>
+      Account Title: Add later<br>
+      Account Number / IBAN: Add later<br>
+      Payment Instructions: Add later
+    </div>
+
+  </div>
+</section>
+
+<section class="enquiry" id="enquiry">
+
+  <h2 class="section-title">HAVE A QUESTION?</h2>
+
+  <p class="subtitle">
+    We'd love to hear from you.
+  </p>
+
+  <div class="form-box">
+
+    <h3>Send an Enquiry</h3>
+
+    <form id="enquiryForm">
+
+      <div class="field">
+        <label for="customerName">Your Name</label>
+        <input
+          id="customerName"
+          type="text"
+          placeholder="Enter your name"
+          required>
+      </div>
+
+      <div class="field">
+        <label for="customerContact">Phone Number or Email</label>
+        <input
+          id="customerContact"
+          type="text"
+          placeholder="Your contact details"
+          required>
+      </div>
+
+      <div class="field">
+        <label for="customerQuestion">Your Question</label>
+        <textarea
+          id="customerQuestion"
+          placeholder="Write your question here..."
+          required></textarea>
+      </div>
+
+      <button class="button" type="submit">
+        SUBMIT ENQUIRY
+      </button>
+
+    </form>
+
+    <p id="enquiryMessage" aria-live="polite"></p>
+
+  </div>
+</section>
+
+<section class="contact" id="contact">
+
+  <h2>LET'S CONNECT</h2>
+
+  <p>
+    Follow SAUNISH or contact us for product information,
+    custom ideas and order enquiries.
+  </p>
+
+  <div class="contact-buttons">
+
+    <a href="#" aria-label="WhatsApp number to be added later">
+      WhatsApp
+    </a>
+
+    <a
+      href="https://instagram.com/saunish.com.pk"
+      target="_blank"
+      rel="noopener">
+      Instagram
+    </a>
+
+    <a href="#enquiry">
+      Contact Us
+    </a>
+
+  </div>
+
+</section>
+
+</main>
+
+<footer>
+
+  <div class="logo">SAUNISH</div>
+
+  <div class="domain">.com.pk</div>
+
+  <p>Thoughtfully Made. Beautifully Yours.</p>
+
+  <p>© 2026 SAUNISH. All rights reserved.</p>
+
+</footer>
+
+<button class="cart-button" onclick="openCart()">
+  MY CART (<span id="cartCount">0</span>)
+</button>
+
+<div class="cart-panel" id="cartPanel">
+
+  <div class="cart-content">
+
+    <button
+      class="close-cart"
+      onclick="closeCart()"
+      aria-label="Close cart">
+      ×
+    </button>
+
+    <h2>YOUR SHOPPING BAG</h2>
+
+    <p id="cartMessage">
+      Your shopping bag is currently empty.
+      Products and checkout will be connected
+      in the next development stage.
+    </p>
+
+  </div>
+
+</div>
+
+<script>
+
+function openCart() {
+  document.getElementById("cartPanel")
+    .classList.add("open");
+}
+
+function closeCart() {
+  document.getElementById("cartPanel")
+    .classList.remove("open");
+}
+
+document.getElementById("cartPanel")
+  .addEventListener("click", function(event) {
+    if (event.target === this) {
+      closeCart();
+    }
+  });
+
+document.getElementById("enquiryForm")
+  .addEventListener("submit", function(event) {
+
+    event.preventDefault();
+
+    document.getElementById("enquiryMessage")
+      .textContent =
+      "Thank you! This enquiry form needs to be connected to SAUNISH before messages can be received.";
+
+    this.reset();
+
+  });
+
+</script>
+
+</body>
+</html>
