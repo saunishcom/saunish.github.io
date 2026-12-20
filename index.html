@@ -52,3 +52,4 @@ function toggleMenu(){document.getElementById('mobileLinks').classList.toggle('s
 function checkout(){if(!cart.length){alert('Your cart is empty.');return}const lines=cart.map(x=>`${x.name} × ${x.qty} — ${money(x.price*x.qty)}`).join('%0D%0A');const total=cart.reduce((s,x)=>s+x.price*x.qty,0);location.href=`mailto:saunishart@gmail.com?subject=SAUNISH%20Order%20Enquiry&body=Hello%20SAUNISH,%0D%0A%0D%0AI'd%20like%20to%20order:%0D%0A${lines}%0D%0A%0D%0ATotal%20(before%20delivery):%20${money(total)}%0D%0A%0D%0AMy%20name:%0D%0AMy%20phone:%0D%0ADelivery%20address:%0D%0APayment%20preference%20(COD/Bank%20Transfer):`}
 document.getElementById('year').textContent=new Date().getFullYear();renderCategories();renderFilters();renderProducts();renderCart();
 </script></body></html>
+
